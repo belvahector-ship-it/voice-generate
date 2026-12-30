@@ -1,0 +1,6 @@
+{
+  "name": "voice-generate",
+  "owner": { "name": "belvahector-ship-it" },
+  "description": "Narasi suara dari naskah, oleh belvahector-ship-it.",
+  "plugins": [{ "name": "voice-generate", "source": "./", "description": "Narasi suara dari naskah: kloning suara berizin, tiga nada, lokal atau Kaggle, diperiksa otomatis." }]
+}

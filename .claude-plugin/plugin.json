@@ -1,0 +1,8 @@
+{
+  "name": "voice-generate",
+  "description": "Membuat narasi suara dari naskah dengan meniru suara pengguna sendiri: rekaman tiga nada, OmniVoice di komputer (VoiceStudio) atau GPU Kaggle, lalu pemeriksaan kata dan bunyi otomatis. Untuk voiceover, podcast, dan narasi video.",
+  "version": "1.0.0",
+  "author": { "name": "belvahector-ship-it" },
+  "repository": "https://github.com/belvahector-ship-it/voice-generate",
+  "license": "Apache-2.0"
+}

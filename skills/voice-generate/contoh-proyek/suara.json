@@ -1,0 +1,14 @@
+{
+  "nada": {
+    "penasaran": { "rekaman": "contoh/penasaran.wav", "teks": "Isi persis dari yang diucapkan di rekaman ini." },
+    "tenang": { "rekaman": "contoh/tenang.wav", "teks": "Isi persis dari yang diucapkan di rekaman ini." },
+    "tegas": { "rekaman": "contoh/tegas.wav", "teks": "Isi persis dari yang diucapkan di rekaman ini." }
+  },
+  "bahasa": "Indonesian",
+  "kodeBahasa": "id",
+  "mesin": "omnivoice-gguf",
+  "langkah": 32,
+  "laju": 1.15,
+  "benih": [7, 11],
+  "sukuPerDetik": 5.3
+}
